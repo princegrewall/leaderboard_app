@@ -24,7 +24,7 @@ type RankedUser = {
   rating: number;
 };
 
-const API_URL = "http://localhost:8080";
+const API_URL = "https://leaderboard-app-wx2k.onrender.com";
 
 type Tab = "leaderboard" | "search";
 
